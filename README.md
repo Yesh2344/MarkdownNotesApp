@@ -24,3 +24,5 @@ A note-taking app built with React, allowing users to create, edit, and delete n
 [![Build Status](https://travis-ci.org/your-username/MarkdownNotesApp.svg?branch=master)](https://travis-ci.org/your-username/MarkdownNotesApp)
 [![Code Coverage](https://codecov.io/gh/your-username/MarkdownNotesApp/branch/master/graph/badge.svg)](https://codecov.io/gh/your-username/MarkdownNotesApp)
 [![License](https://img.shields.io/github/license/your-username/MarkdownNotesApp)](https://github.com/your-username/MarkdownNotesApp/blob/master/LICENSE)
+
+Additional details added.
