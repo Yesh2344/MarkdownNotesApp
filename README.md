@@ -26,3 +26,6 @@ A note-taking app built with React, allowing users to create, edit, and delete n
 [![License](https://img.shields.io/github/license/your-username/MarkdownNotesApp)](https://github.com/your-username/MarkdownNotesApp/blob/master/LICENSE)
 
 Additional details added.
+
+
+Additional details added.
